@@ -1,0 +1,61 @@
+part_id,part_number,description,supplier_id,aql,unit_cost
+1,PN-10001,Multi-lumen tube,1,2.5,3.09
+2,PN-10009,Single-lumen tube,1,1.0,20.08
+3,PN-10013,Braided shaft,1,1.0,60.98
+4,PN-10050,Tapered tube,1,2.5,19.05
+5,PN-10090,Luer hub,2,1.0,68.88
+6,PN-10093,Strain relief,2,1.0,59.46
+7,PN-10117,Handle housing,2,1.0,13.55
+8,PN-10141,Valve body,2,0.65,8.25
+9,PN-10150,Stainless mandrel,3,1.0,72.1
+10,PN-10169,Hypotube,3,0.65,62.14
+11,PN-10206,Marker band,3,0.65,82.73
+12,PN-10233,Tip electrode,3,0.65,47.1
+13,PN-10259,Multi-lumen tube,4,1.0,60.01
+14,PN-10264,Single-lumen tube,4,1.0,65.8
+15,PN-10272,Braided shaft,4,1.0,73.7
+16,PN-10299,Tapered tube,4,1.0,38.76
+17,PN-10325,Sterile pouch,5,1.0,31.72
+18,PN-10341,Header bag,5,1.0,59.77
+19,PN-10348,Barrier film,5,1.0,45.59
+20,PN-10366,Peel lid,5,1.0,39.51
+21,PN-10386,Luer hub,6,1.0,58.32
+22,PN-10392,Strain relief,6,1.0,69.92
+23,PN-10415,Handle housing,6,2.5,23.05
+24,PN-10431,Valve body,6,1.0,18.39
+25,PN-10465,Compression spring,7,2.5,75.24
+26,PN-10497,Coil wire,7,1.0,22.81
+27,PN-10515,Guide wire core,7,1.0,63.6
+28,PN-10545,Pull wire,7,2.5,31.02
+29,PN-10556,UV-cure adhesive,8,2.5,8.09
+30,PN-10562,Cyanoacrylate,8,0.65,13.33
+31,PN-10575,Epoxy kit,8,2.5,50.86
+32,PN-10602,Primer,8,2.5,50.81
+33,PN-10634,Stainless mandrel,9,1.0,82.55
+34,PN-10637,Hypotube,9,0.65,58.07
+35,PN-10674,Marker band,9,1.0,65.42
+36,PN-10698,Tip electrode,9,0.65,25.23
+37,PN-10711,Silicone gasket,10,2.5,0.67
+38,PN-10730,Balloon blank,10,1.0,43.35
+39,PN-10739,Seal ring,10,1.0,71.61
+40,PN-10774,Septum,10,1.0,13.33
+41,PN-10787,Shipper box,11,0.65,51.07
+42,PN-10821,Tray insert,11,0.65,9.86
+43,PN-10847,Label stock,11,1.0,20.66
+44,PN-10865,IFU insert,11,0.65,7.65
+45,PN-10899,Luer hub,12,0.65,83.14
+46,PN-10936,Strain relief,12,1.0,11.26
+47,PN-10969,Handle housing,12,1.0,22.82
+48,PN-10999,Valve body,12,1.0,78.99
+49,PN-11014,Stopcock,13,1.0,34.15
+50,PN-11040,Y-connector,13,2.5,76.51
+51,PN-11071,Check valve,13,0.65,21.37
+52,PN-11078,Adapter,13,1.0,2.18
+53,PN-11116,Hydrophilic coating,14,1.0,50.18
+54,PN-11119,PTFE liner,14,0.65,60.28
+55,PN-11125,Lubricious coat,14,1.0,6.1
+56,PN-11130,Primer coat,14,1.0,6.39
+57,PN-11148,Compression spring,15,1.0,57.0
+58,PN-11164,Coil wire,15,1.0,61.6
+59,PN-11203,Guide wire core,15,2.5,20.96
+60,PN-11236,Pull wire,15,2.5,16.51

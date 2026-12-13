@@ -1,0 +1,4 @@
+capa_id,capa_number,supplier_id,trigger_reason,root_cause_category,opened_date,closed_date,status
+1,CAPA-2026-001,12,CRITICAL_DEFECT,Process,2026-03-30,2026-06-14,CLOSED
+2,CAPA-2026-002,9,REPEAT_NCR,Documentation,2026-08-23,2026-11-09,CLOSED
+3,CAPA-2026-003,4,REPEAT_NCR,Process,2026-09-03,,OPEN

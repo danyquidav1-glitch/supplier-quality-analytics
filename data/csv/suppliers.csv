@@ -1,0 +1,16 @@
+supplier_id,supplier_code,supplier_name,country,material_category,approved_since
+1,SUP-001,Bluecrest Polymer Labs,United States,Tubing,2022-03-04
+2,SUP-002,Kestrelline Molding Co.,United States,Molded parts,2016-04-01
+3,SUP-003,Arbelo Precision Metals,Mexico,Machined metal,2015-04-13
+4,SUP-004,Quarrystone Extrusions,United States,Tubing,2023-04-26
+5,SUP-005,Velmora Medical Films,Ireland,Films and pouches,2018-01-31
+6,SUP-006,Tidewell Components,Costa Rica,Molded parts,2017-09-30
+7,SUP-007,Orrin & Hale Springs,United States,Springs and wire,2017-07-03
+8,SUP-008,Cindral Adhesive Systems,Germany,Adhesives,2016-07-25
+9,SUP-009,Pellanor Supply Group,China,Machined metal,2023-04-05
+10,SUP-010,Marrowgate Silicone Works,United States,Silicone parts,2016-02-24
+11,SUP-011,Hollisbrook Packaging,Canada,Packaging,2022-08-03
+12,SUP-012,Zenthari Micro Components,Malaysia,Molded parts,2023-04-22
+13,SUP-013,Larkspur Fluid Fittings,United States,Fittings,2021-02-11
+14,SUP-014,Brennick Coatings Inc.,United States,Coatings,2015-12-23
+15,SUP-015,Ostrava Wire Technologies,Czech Republic,Springs and wire,2021-08-15

@@ -1,0 +1,9 @@
+defect_code,category,description,default_severity
+DIM-01,DIMENSIONAL,Outer diameter out of tolerance,MAJOR
+DIM-02,DIMENSIONAL,Length out of tolerance,MAJOR
+DIM-03,DIMENSIONAL,Wall thickness below minimum,CRITICAL
+DIM-04,DIMENSIONAL,Feature position out of tolerance,MINOR
+DOC-01,DOCUMENTATION,Certificate of Conformance missing,MAJOR
+DOC-02,DOCUMENTATION,CoC lot number does not match shipment,MAJOR
+DOC-03,DOCUMENTATION,Material certification missing or incomplete,MAJOR
+DOC-04,DOCUMENTATION,Wrong drawing revision referenced,MAJOR
